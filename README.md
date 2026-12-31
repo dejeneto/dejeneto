@@ -1,5 +1,6 @@
-![Dejene Tolera Banner](./banner.png)
-
+<div align="center">
+  <img src="./banner.png" alt="Dejene Tolera - Full Stack Software Developer" width="100%" />
+<div>
 # Hi there, I'm Dejene Tolera 👋
 
 **Full Stack Software Developer** | *Addis Ababa, Ethiopia*
