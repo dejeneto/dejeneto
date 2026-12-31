@@ -19,7 +19,7 @@ I build scalable web applications, Progressive Web Apps (PWAs), restaurant & POS
 
 Rooted in the Afaan Oromoo concept of **Ifa** (*light, clarity, and progress*), **Ifoman Technology** operates across four core platforms:
 - 💻 **Ifoman Tech** — Custom software development, web apps, and cloud systems
-- 🛍️ **Ifoman Mart / Gebeya** — E-commerce and digital marketplace platform
+- 🛍️ **Ifoman Mart** — E-commerce and digital marketplace platform
 - 📦 **Ifoman Trading** — Commercial supply, B2B commerce, and order operations
 - 💡 **Ifoman Solution** — Report dashboards, IT strategy, and enterprise consulting
 
