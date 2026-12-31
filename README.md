@@ -1,12 +1,10 @@
 <div align="center">
-  <!-- Optional: Upload your banner image into Dejene-Tolera/Dejene-Tolera as banner.png and uncomment the line below -->
-  <img src="./telegram_banner.jpg" alt="Ifoman Technology Banner" width="100%" />
+  <img src="./banner.png" alt="Dejene Tolera - Full Stack Software Developer" width="100%" />
 
   <h1>Hi there, I'm Dejene Tolera 👋</h1>
-  <p><strong>General Manager & Founder at Ifoman Technology</strong> • <em>Illuminating Digital Innovation & Commerce</em></p>
+  <p><strong>Full Stack Software Developer</strong> • <em>Addis Ababa, Ethiopia</em></p>
 
   <p>
-    <a href="https://github.io"><img src="https://shields.io" alt="Website" /></a>
     <a href="mailto:dejenetolera47@gmail.com"><img src="https://shields.io" alt="Email" /></a>
     <a href="tel:+251923885424"><img src="https://shields.io" alt="Phone" /></a>
   </p>
@@ -14,42 +12,61 @@
 
 ---
 
-### 🚀 About Me & Ifoman Technology
-I build scalable web applications, Progressive Web Apps (PWAs), restaurant & POS management systems, business intelligence dashboards, and e-commerce platforms in **Addis Ababa, Ethiopia**.
-
-Rooted in the Afaan Oromoo concept of **Ifa** (*light, clarity, and progress*), **Ifoman Technology** operates across four core platforms:
-- 💻 **Ifoman Tech** — Custom software development, web apps, and cloud systems
-- 🛍️ **Ifoman Mart** — E-commerce and digital marketplace platform
-- 📦 **Ifoman Trading** — Commercial supply, B2B commerce, and order operations
-- 💡 **Ifoman Solution** — Report dashboards, IT strategy, and enterprise consulting
+### 👨‍💻 About Me
+I am a **Full Stack Software Developer** based in **Addis Ababa, Ethiopia**. I specialize in designing and building scalable web applications, Progressive Web Apps (PWAs), enterprise management systems, POS solutions, and interactive reporting dashboards focused on clean architecture, reliability, and practical business impact.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🎓 Education & Honors
+- **B.Sc. in Information Systems** — *Wolkite University* (2022)
+  - 🏅 **Gold Medalist** (Top-Ranking Graduate)
+  - 📊 **CGPA:** `3.93 / 4.00`
+- **Core Focus:** Information Systems Architecture, Software Engineering, Web Application Development, Database Management Systems, and Linux Server Administration
 
+---
+
+### 🛠️ Technical Skills & Stack
+
+**Backend & APIs**
 <p>
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="FastAPI" />
   <img src="https://shields.io" alt="Django" />
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="PHP" />
+  <img src="https://shields.io" alt="SQLAlchemy" />
+  <img src="https://shields.io" alt="REST API" />
+</p>
+
+**Frontend & Mobile Web**
+<p>
   <img src="https://shields.io" alt="HTML5" />
   <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="JavaScript" />
   <img src="https://shields.io" alt="Bootstrap 5" />
+  <img src="https://shields.io" alt="Jinja2" />
+  <img src="https://shields.io" alt="PWA" />
+</p>
+
+**Databases, Servers & DevOps**
+<p>
+  <img src="https://shields.io" alt="MySQL" />
+  <img src="https://shields.io" alt="MariaDB" />
+  <img src="https://shields.io" alt="SQLite" />
   <img src="https://shields.io" alt="Ubuntu Linux" />
   <img src="https://shields.io" alt="Nginx" />
   <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
 </p>
 
 ---
 
-### 📌 Current Projects & Solutions
-- 🌐 **[Ifoman Technology Official Site](https://github.io)** — Multilingual corporate & platform portal
-- 📈 **Performance Management System** — Employee KPIs, goal tracking, and automated scorecards
-- 🤝 **Partner Management System** — B2B partner onboarding, tier tracking, and workflows
-- 📊 **Report Dashboard** — Interactive analytics with real-time metrics and Excel/CSV exports
-- ☕ **Cafe Management System** — QR customer menus, role-based access, and 58mm thermal printing
-- 🛒 **Marketplace & Order Management System** — Multi-vendor catalog and fulfillment tracking
+### 📌 Featured Projects
+- 📊 **Performance Management System** — Employee KPI tracking, goal management, and automated evaluation scorecards.
+- 🤝 **Partner Management System** — Partner onboarding, tier tracking, contract records, and workflow management.
+- 📈 **Report Dashboard** — Interactive analytics dashboard with real-time metrics, multi-filter tables, and Excel/CSV exports.
+- ☕ **Cafe & Restaurant Management System** — Full-stack system with QR customer menus, role-based access (`Admin`, `Manager`, `Cashier`), and 58mm thermal receipt printing.
+- 🛒 **Marketplace & Order Management System** — Multi-vendor product catalog, shopping cart, and order tracking platform.
+- 🎓 **Student Management System** — Academic records, course enrollments, GPA/CGPA calculation, and report card export.
 
 ---
 
@@ -60,6 +77,13 @@ Rooted in the Afaan Oromoo concept of **Ifa** (*light, clarity, and progress*), 
   <img height="170em" src="https://vercel.app" alt="Top Languages" />
 </div>
 
+---
+
+### 📫 Contact Me
+- **Email:** [dejenetolera47@gmail.com](mailto:dejenetolera47@gmail.com)
+- **Phone:** +251 923 885 424
+- **GitHub:** [github.com](https://github.com)
+- **Location:** Addis Ababa, Ethiopia
 
 
 <!--
