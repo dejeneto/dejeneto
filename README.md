@@ -19,6 +19,7 @@ I design and build scalable web applications, Progressive Web Apps (PWAs), enter
 
 ### 🛠️ Technical Skills & Stack
 * **Backend & APIs:** Python, FastAPI, Django, PHP, SQLAlchemy, REST APIs
+* **Computer Vision & AI:** OpenCV, Face Recognition, Biometric Student Identification
 * **Frontend & Mobile Web:** HTML5, CSS3, JavaScript, Bootstrap 5, Jinja2, Progressive Web Apps (PWA)
 * **Databases:** MySQL, PostgreSQL, SQLite
 * **Servers, DevOps & Tools:** Ubuntu Linux, Nginx, Systemd, Git, GitHub
@@ -26,6 +27,7 @@ I design and build scalable web applications, Progressive Web Apps (PWAs), enter
 ---
 
 ### 📌 Featured Projects
+* 🤖 **Cafeteria Management System using Face Recognition** — Automated biometric identification system that recognizes and verifies students accessing the university cafeteria during **breakfast, lunch, and dinner** periods, preventing duplicate meal access and streamlining meal tracking.
 * 📊 **Performance Management System** — Employee KPI tracking, goal management, and automated evaluation scorecards.
 * 🤝 **Partner Management System** — Partner onboarding, tier tracking, contract records, and workflow management.
 * 📈 **Report Dashboard** — Interactive analytics dashboard with real-time metrics, multi-filter tables, and Excel/CSV exports.
