@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Optional: Upload your banner image into Dejene-Tolera/Dejene-Tolera as banner.png and uncomment the line below -->
-  <!-- <img src="./banner.png" alt="Ifoman Technology Banner" width="100%" /> -->
+  <img src="./telegram_banner.jpg" alt="Ifoman Technology Banner" width="100%" />
 
   <h1>Hi there, I'm Dejene Tolera 👋</h1>
   <p><strong>General Manager & Founder at Ifoman Technology</strong> • <em>Illuminating Digital Innovation & Commerce</em></p>
