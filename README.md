@@ -40,7 +40,7 @@ I design and build scalable web applications, Progressive Web Apps (PWAs), enter
 ### 📫 Contact Me
 * **Email:** [dejenetolera47@gmail.com](mailto:dejenetolera47@gmail.com)
 * **Phone:** +251 923 885 424
-* **GitHub:** [https://github.com](https://github.com/Dejene-Tolera/Dejene-Tolera/)
+* **GitHub:** [https://github.com](https://github.com/Dejene-Tolera)
 * **Location:** Addis Ababa, Ethiopia
 
 
