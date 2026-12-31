@@ -1,3 +1,5 @@
+![Dejene Tolera Banner](banner.jpg)
+
 
 # Hi there, I'm Dejene Tolera 👋
 
